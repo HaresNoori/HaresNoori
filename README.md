@@ -1,19 +1,24 @@
-### Hares Noori: I put AI to work in heavy industry
+# Hares Noori
 
-Mining engineer and Senior Associate at [MinEx Associates](https://minex.org). I build AI systems that fit how mines, plant rooms and industrial back offices actually run, and I keep every output traceable to its input.
+Frontier models pass the textbook mining questions. The judgement calls are where they are tested.
 
-#### What I build
+I am a mining engineer and Senior Associate at MinEx Associates, London. I write expert evaluations for mining-geoscience AI, and I build tools that keep every output traceable to its input.
 
-**[`pashto-local-asr`](https://github.com/HaresNoori/pashto-local-asr)**: offline Pashto speech-to-text on a laptop CPU, with input hashing, pinned model revisions and a quality screen that flags unreliable drafts. Benchmarked on public test data, and the README says where it isn't good enough yet.
+## Mining AI
 
-In the workshop, released here as each is ready:
-- **Safe email for AI agents**: a mail bridge that lets agents draft and file mail, with human sign-off before anything is sent.
-- **Human-in-the-loop agent operations**: the coordinator-and-worker setup I use to run research, software builds and outreach across my own ventures.
-- **UK F-gas compliance tools**: calculators for refrigeration contractors.
+- **[orebench](https://github.com/HaresNoori/orebench)**: an expert-written benchmark of mining geoscience and mining finance reasoning for frontier models. 30 public items, preliminary v0.1 results for three models, and the design of a harder tier. Single run, n=30; limits are in the README.
+- **[openprospect](https://github.com/HaresNoori/openprospect)**: a mineral prospectivity modelling library with evidence labels. Demonstrated on synthetic data only.
 
-#### Work with me
-- **Mining finance and due diligence**: independent fatal-flaw reviews for investors and lenders, via [MinEx Associates](https://minex.org) · haresn@minex.org
-- **AI operations for industrial firms**: fractional, retainer-based · hares.noori777@gmail.com
-- **LinkedIn**: [linkedin.com/in/haresnoori](https://www.linkedin.com/in/haresnoori)
+## Tools
 
-Trained at Camborne School of Mines, TU Delft, Aalto and RWTH Aachen.
+- **[agent-ops-toolkit](https://github.com/HaresNoori/agent-ops-toolkit)**: guardrails for AI agents that send email or share work.
+- **[local-agent-hub](https://github.com/HaresNoori/local-agent-hub)**: a loopback broker for approval-gated handoffs between local agent tools.
+- **[pashto-local-asr](https://github.com/HaresNoori/pashto-local-asr)**: offline Pashto speech-to-text drafts with provenance and a quality screen. Audio stays on your machine.
+
+## Work with me
+
+- **AI teams:** expert writing and review of mining and geoscience evaluation items. hares.noori777@gmail.com
+- **Investors, lenders, project owners:** independent mining finance and due diligence reviews through MinEx Associates. haresn@minex.org
+- **Industrial firms:** fractional, retainer-based AI operations. hares.noori777@gmail.com
+
+[haresnoori.com](https://haresnoori.com) · [LinkedIn](https://www.linkedin.com/in/haresnoori/) · [MinEx Associates](https://minex.org)
